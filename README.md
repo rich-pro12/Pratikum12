@@ -1,4 +1,6 @@
-# Pratikum12
+# Richie Pranata
+# 312410451
+# TI.24.A.5
 # Praktikum 12 – Autentikasi dan Session
 
 ## Tujuan
